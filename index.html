@@ -1,10 +1,81 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-  <title>Mi web</title>
+  <meta charset="UTF-8">
+  <title>Mi blog</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #eee;
+    }
+
+    header {
+      background: #1f1f1f;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav {
+      background: #181818;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #ccc;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .post {
+      background: #1a1a1a;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+
+    .post h2 {
+      margin-top: 0;
+    }
+  </style>
 </head>
 <body>
-  <h1>Hola bro 👋</h1>
-  <p>Esta es mi primera web online.</p>
+
+<header>Mi blog personal</header>
+
+<nav>
+  <a href="#">Inicio</a>
+  <a href="#">Proyectos</a>
+  <a href="#">Sobre mí</a>
+</nav>
+
+<div class="container">
+
+  <div class="post">
+    <h2>Primer post</h2>
+    <p>Estoy probando mi web 😎</p>
+  </div>
+
+  <div class="post">
+    <h2>Otro post</h2>
+    <p>Aquí iré subiendo cosas random.</p>
+  </div>
+
+</div>
+
 </body>
 </html>
